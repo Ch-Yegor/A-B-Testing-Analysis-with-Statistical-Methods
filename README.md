@@ -1,5 +1,6 @@
-### Readme contains only the A/B test plan. The implementation, results, and comments explaining the choices and decisions are provided in the Jupyter notebook.
-### Certain parts of the work, such as defining the target audience and calculating the sample size, are unused and included to reflect real-world conditions, ensure plan accuracy, and showcase my skills.
+#### Readme contains only the A/B test plan. The implementation, results, and comments explaining the choices and decisions are provided in the Jupyter notebook.
+#### Certain parts of the work, such as defining the target audience and calculating the sample size, are unused and included to reflect real-world conditions, ensure plan accuracy, and showcase my skills.
+#### Data source: [Marketing A/B Testing]( https://www.kaggle.com/datasets/faviovaz/marketing-ab-testing/data)
 
 
 # Marketing A/B testing
@@ -13,7 +14,7 @@ Increase conversion rate (CR) by at least 1 percentage point by showing commerci
 * Target audience: All website visitors / app users
 * Randomization: User-level random assignment to ad type (Commercial vs PSA), stratified by day of week and hour of day, with balanced ad frequency across groups
 * Stopping Criteria: Minimum of 7 full calendar days, but if the minimum required sample size is not reached during this period, the experiment should continue until the end of the next 7 full calendar days.
-### * Analysis plan
+* ###  Analysis plan
 1) Primary hypothesis
     * Hypotheses: H0: CR(ad) = CR(psa); H1: CR(ad) > CR(psa)
     * Statistical method: Two-sample z-test for proportions
