@@ -6,7 +6,7 @@
 # Marketing A/B testing
 
 ## 1. Business Objective
-Increase conversion rate (CR) by at least 1 percentage point by showing commercial ads instead of PSA.
+Increase conversion rate (CR) by at least 0.5 percentage point by showing commercial ads instead of PSA.
 
 ## 2. Experiment design
 * Metrics and Variables: 1) Primary metric: Conversion Rate (CR); 2) Secondary metrics: None – the dataset contains only CR, other metrics are absent; 3) Guardrail metrics: None – appropriate data are absent; 4) Explanatory factor (treatment): Ad type; 5) Covariate / segmentation variable: Ad count, Day of week, Hour of day.
